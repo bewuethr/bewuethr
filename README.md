@@ -1,5 +1,5 @@
 ### Hi there :wave:
 
-It's Tuesday! I'm probably sleeping.
+It's Wednesday! I'm probably sleeping.
 
-Weather in Victoria BC: light drizzle, at +7°C.
+Weather in Victoria BC: mist, at +4°C.
