@@ -1,5 +1,5 @@
 ### Hi there :wave:
 
-It's Thursday! I'm probably sleeping.
+It's Friday! I'm probably sleeping.
 
-Weather in Victoria BC: light rain, at +6°C.
+Weather in Victoria BC: partly Cloudy , at +4°C.
