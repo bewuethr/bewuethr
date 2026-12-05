@@ -1,5 +1,5 @@
 ### Hi there :wave:
 
-It's Friday! I'm probably working for [this bunch](https://github.com/kohofinancial), lighting a fire under some Acctions workflow.
+It's Saturday! I'm probably sleeping.
 
-Weather in Victoria BC: patchy rain nearby, at +8°C.
+Weather in Victoria BC: mist, at +5°C.
