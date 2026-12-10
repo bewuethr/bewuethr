@@ -1,5 +1,5 @@
 ### Hi there :wave:
 
-It's Wednesday! I'm probably working for [this bunch](https://github.com/kohofinancial), polishing a command line interface.
+It's Thursday! I'm probably sleeping.
 
-Weather in Victoria BC: light rain, at +7°C.
+Weather in Victoria BC: patchy rain nearby, at +11°C.
