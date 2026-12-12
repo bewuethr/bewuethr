@@ -1,5 +1,5 @@
 ### Hi there :wave:
 
-It's Friday! I'm probably working for [this bunch](https://github.com/kohofinancial), figuring out who should take care of which service.
+It's Saturday! I'm probably sleeping.
 
-Weather in Victoria BC: sunny, at +4°C.
+Weather in Victoria BC: partly Cloudy , at +-0°C.
