@@ -1,5 +1,5 @@
 ### Hi there :wave:
 
-It's Tuesday! I might be fiddling with my [dotfiles](https://github.com/bewuethr/dotfiles).
+It's Wednesday! I'm probably sleeping.
 
-Weather in Victoria BC: partly Cloudy , at +8°C.
+Weather in Victoria BC: overcast , at +5°C.
