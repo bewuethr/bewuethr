@@ -2,4 +2,4 @@
 
 It's Sunday! I'm probably sleeping.
 
-Weather in Victoria BC: light rain shower, at +4°C.
+Weather in Victoria BC: mist, at +2°C.
