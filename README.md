@@ -1,5 +1,5 @@
 ### Hi there :wave:
 
-It's Sunday! I might be crafting a fascinating [blog post](https://benjaminwuethrich.dev).
+It's Monday! I'm probably working for [this bunch](https://github.com/kohofinancial), moving some Jira tickets.
 
-Weather in Victoria BC: overcast , at +7°C.
+Weather in Victoria BC: light drizzle, at +7°C.
