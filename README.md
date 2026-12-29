@@ -1,5 +1,5 @@
 ### Hi there :wave:
 
-It's Monday! I'm probably working for [this bunch](https://github.com/kohofinancial), reviewing some pull requests.
+It's Tuesday! I'm probably sleeping.
 
-Weather in Victoria BC: overcast, at +12°C.
+Weather in Victoria BC: light rain, at +8°C.
